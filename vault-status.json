@@ -1,0 +1,27 @@
+{
+ "version": 1,
+ "generated_at": 1796204336858,
+ "notes": 600,
+ "links": 442,
+ "sessions": 123,
+ "today_new": 37,
+ "agents_active": 2,
+ "by_category": {
+  "person": 41,
+  "group": 3,
+  "project": 27,
+  "fact": 376,
+  "pref": 125,
+  "agent": 25,
+  "infra": 3
+ },
+ "agent_states": {
+  "active": 4,
+  "idle": 17,
+  "planned": 4,
+  "unknown": 3
+ },
+ "events": 10,
+ "contradictions": 5,
+ "feed_bytes": 122520
+}
