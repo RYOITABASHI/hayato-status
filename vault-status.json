@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generated_at": 1796370269459,
+ "generated_at": 1796391877293,
  "notes": 600,
  "links": 485,
  "sessions": 137,
- "today_new": 35,
- "agents_active": 4,
+ "today_new": 42,
+ "agents_active": 2,
  "by_category": {
   "person": 51,
   "group": 5,
@@ -16,12 +16,12 @@
   "infra": 3
  },
  "agent_states": {
-  "active": 6,
-  "idle": 11,
+  "active": 4,
+  "idle": 12,
   "planned": 3,
-  "unknown": 20
+  "unknown": 21
  },
  "events": 10,
  "contradictions": 5,
- "feed_bytes": 126516
+ "feed_bytes": 126669
 }
