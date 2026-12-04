@@ -1,27 +1,27 @@
 {
  "version": 1,
- "generated_at": 1796348667254,
+ "generated_at": 1796370269459,
  "notes": 600,
- "links": 481,
+ "links": 485,
  "sessions": 137,
- "today_new": 23,
- "agents_active": 1,
+ "today_new": 35,
+ "agents_active": 4,
  "by_category": {
-  "person": 49,
+  "person": 51,
   "group": 5,
   "project": 33,
-  "fact": 357,
-  "pref": 118,
-  "agent": 35,
+  "fact": 354,
+  "pref": 117,
+  "agent": 37,
   "infra": 3
  },
  "agent_states": {
-  "active": 2,
-  "idle": 15,
-  "planned": 6,
-  "unknown": 15
+  "active": 6,
+  "idle": 11,
+  "planned": 3,
+  "unknown": 20
  },
  "events": 10,
  "contradictions": 5,
- "feed_bytes": 126173
+ "feed_bytes": 126516
 }
