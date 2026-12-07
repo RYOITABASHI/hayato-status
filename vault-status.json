@@ -1,16 +1,16 @@
 {
  "version": 1,
- "generated_at": 1796607865313,
+ "generated_at": 1796629459421,
  "notes": 600,
  "links": 494,
  "sessions": 156,
- "today_new": 21,
+ "today_new": 29,
  "agents_active": 1,
  "by_category": {
   "person": 54,
   "group": 6,
-  "project": 42,
-  "fact": 344,
+  "project": 43,
+  "fact": 343,
   "pref": 114,
   "agent": 37,
   "infra": 3
@@ -23,5 +23,5 @@
  },
  "events": 10,
  "contradictions": 5,
- "feed_bytes": 127154
+ "feed_bytes": 127273
 }
