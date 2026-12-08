@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": 1796678275365,
+ "generated_at": 1796713431250,
  "notes": 600,
  "links": 494,
  "sessions": 156,
@@ -17,11 +17,11 @@
  },
  "agent_states": {
   "active": 0,
-  "idle": 4,
+  "idle": 2,
   "planned": 3,
-  "unknown": 33
+  "unknown": 35
  },
  "events": 10,
  "contradictions": 5,
- "feed_bytes": 127189
+ "feed_bytes": 127195
 }
